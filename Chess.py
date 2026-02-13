@@ -343,7 +343,6 @@ def find_king(color):
 #if one has a king in it, check if the move makes it so the path is not clear anymore or not
 def move_leaves_king_in_check(fr,fc,tr,tc):
     king_r,king_c=find_king(turn)
-    if turn==
     
 
 
